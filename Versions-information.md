@@ -7,3 +7,6 @@
    * Warnings logging
    * Errors logging
    * Auto deleting of the not existing variables
+
+### version 0.0.3
+1. Add character case
